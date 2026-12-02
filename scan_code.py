@@ -52,7 +52,7 @@ def rotate(img, angle):
 
 
 def locate_candidates(gray, max_candidates=5):
-    # barcodes are basically a pile of strong vertical edges, so look at the
+    # barcodes are pretty much a pile of strong vertical edges, so we look at the
     # gradient magnitude and see where that's dense
     gx = cv2.Sobel(gray, cv2.CV_32F, 1, 0, ksize=3)
     gy = cv2.Sobel(gray, cv2.CV_32F, 0, 1, ksize=3)
@@ -107,7 +107,7 @@ def decode_candidates(gray, debug_path=None):
         M = cv2.getRotationMatrix2D((cx, cy), angle, 1.0)
         level = cv2.warpAffine(small, M, (small.shape[1], small.shape[0]), borderValue=255)
 
-        # crop around the box with a bit of padding (the quiet zone matters for decoding)
+        # crop around the box with a bit of padding
         pad = 20
         y0, y1 = max(0, int(cy - h / 2 - pad)), int(cy + h / 2 + pad)
         x0, x1 = max(0, int(cx - w / 2 - pad)), int(cx + w / 2 + pad)

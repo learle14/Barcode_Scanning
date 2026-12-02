@@ -62,7 +62,7 @@ def generate_packing_slip(order_data, output_pdf):
     if os.path.exists(barcode_path):
         os.remove(barcode_path)
 
-# List of 5 sample orders
+# List of 6 sample orders
 orders = [
     {
         "order_id": "ORD-2026-8841",
