@@ -132,6 +132,20 @@ orders = [
             {"sku": "ENC-ABS-100", "name": "Waterproof ABS Project Enclosure", "qty": 1},
             {"sku": "GLD-PG7-10", "name": "Nylon Cable Gland PG7 (10-Pack)", "qty": 1},
         ]
+    },
+    {
+        "order_id": "ORD-2026-8846",
+        "date": "2026-11-30",
+        "shipping_address": [
+            "Casey Brooks",
+            "240 Easy Drive",
+            "Springfield, MA 01103"
+        ],
+        "items": [
+            {"sku": "APY-NSU-13", "name": "Air Quality Detector", "qty": 1},
+            {"sku": "ALT-ABY-10", "name": "Power Supply", "qty": 1},
+            {"sku": "SLV-PSG-110", "name": "Silver Cable", "qty": 1},
+        ]
     }
 ]
 

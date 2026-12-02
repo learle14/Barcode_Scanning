@@ -1,0 +1,5 @@
+
+opencv-python>=4.8
+numpy>=1.24
+pymupdf>=1.24.3
+pyzbar>=0.1.9
